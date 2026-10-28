@@ -43,6 +43,20 @@ Based in **Berlin**, I work with early-stage startups and growth teams to elimin
 
 ## Featured Projects
 
+### [Inbound Lead Router — Speed-to-Lead SLA](https://github.com/ARIA994/inbound-lead-router)
+> Qualifies, enriches, and scores inbound demo requests in HubSpot, routes them to the right rep (round-robin AE, SDR, or nurture), and escalates to a manager when nobody reacts within the 15-minute SLA.
+
+`n8n` `HubSpot` `Apollo.io` `Claude` `Gmail API`
+
+---
+
+### [Outbound Loop — Multi-Country Email Sequence](https://github.com/ARIA994/outbound-loop)
+> Five-touch outbound sequence where each country's pitch, tone, CTA, and banned claims live as data. Claude writes every email, code-based checks gate each one, and only passing emails become Gmail drafts for human review.
+
+`n8n` `Supabase` `Claude` `SQL` `Gmail API`
+
+---
+
 ### [Sales Knowledge Agent — RAG Assistant for Sales Reps](https://github.com/ARIA994/sales-knowledge-agent)
 > Question-answering agent built on a company's own documents. Cites the file and section for every fact, refuses when the answer isn't in the documents, and handles follow-up questions with per-user conversation memory.
 
