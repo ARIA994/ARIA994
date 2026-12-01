@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>GTM and Automation Consultant · Berlin, Germany</b><br/>
-  Building end-to-end agentic AI systems and automation pipelines
+  I build the systems behind teams, identify the repetitive tasks and automate them.
 </p>
 
 <p align="center">
