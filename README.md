@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://aria-irani.com"><img src="https://img.shields.io/badge/Website-aria--irani.com-D9622B?style=flat&logo=googlechrome&logoColor=white"/></a>
   <a href="mailto:irani.arya00@gmail.com"><img src="https://img.shields.io/badge/Email-irani.arya00@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/aria-irani-7a9563261"><img src="https://img.shields.io/badge/LinkedIn-Aria%20Irani-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
 </p>
@@ -96,5 +97,6 @@ Based in **Berlin**, I work with early-stage startups and growth teams to elimin
 
 I'm open to freelance projects, collaborations, and founding-team opportunities in the AI/automation space.
 
+🌐 [aria-irani.com](https://aria-irani.com)
 📬 [irani.arya00@gmail.com](mailto:irani.arya00@gmail.com)
 💼 [LinkedIn](https://www.linkedin.com/in/aria-irani-7a9563261)
