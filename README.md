@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Aria Irani 👋</h1>
 
 <p align="center">
-  <b>AI Automation Specialist · Berlin, Germany</b><br/>
+  <b>GTM and Automation Consultant · Berlin, Germany</b><br/>
   Building end-to-end agentic AI systems and automation pipelines
 </p>
 
